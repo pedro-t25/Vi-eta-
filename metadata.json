@@ -1,0 +1,6 @@
+{
+  "name": "Viñeta",
+  "description": "Lector offline de cómics CBR y documentos PDF en español con carrusel 3D y modo manga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
